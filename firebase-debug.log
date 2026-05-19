@@ -1,0 +1,96 @@
+[debug] [2026-05-19T09:17:46.939Z] ----------------------------------------------------------------------
+[debug] [2026-05-19T09:17:46.941Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\bhuva\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-05-19T09:17:46.942Z] CLI Version:   15.18.0
+[debug] [2026-05-19T09:17:46.942Z] Platform:      win32
+[debug] [2026-05-19T09:17:46.942Z] Node Version:  v22.20.0
+[debug] [2026-05-19T09:17:46.942Z] Time:          Tue May 19 2026 14:47:46 GMT+0530 (India Standard Time)
+[debug] [2026-05-19T09:17:46.942Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-05-19T09:17:48.819Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-05-19T09:17:48.819Z] > authorizing via signed-in user (zylensolutionspvt@gmail.com)
+[debug] [2026-05-19T09:17:48.819Z] [iam] checking project topgeoai-new for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-05-19T09:17:48.820Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:17:48.820Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:17:48.821Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions [none]
+[debug] [2026-05-19T09:17:48.821Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions  x-goog-user-project=topgeoai-new
+[debug] [2026-05-19T09:17:48.821Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-05-19T09:18:57.885Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions, {"headers":{},"method":"POST","body":"{\"permissions\":[\"firebase.projects.get\",\"firebasehosting.sites.update\"]}"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions failed, reason: read ECONNRESET
+[debug] [2026-05-19T09:18:57.885Z] [iam] error while checking permissions, command may fail: Failed to make request to https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions
+[debug] [2026-05-19T09:18:57.886Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:18:57.886Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:18:57.886Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/topgeoai-new [none]
+[debug] [2026-05-19T09:19:16.911Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects/topgeoai-new, {"headers":{},"method":"GET","signal":{"reason":""}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects/topgeoai-new failed, reason: read ECONNRESET
+[debug] [2026-05-19T09:19:16.911Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects/topgeoai-new (original: request to https://firebase.googleapis.com/v1beta1/projects/topgeoai-new failed, reason: read ECONNRESET)
+[debug] [2026-05-19T09:19:21.926Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\bhuva\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:309:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-05-19T09:24:12.848Z] ----------------------------------------------------------------------
+[debug] [2026-05-19T09:24:12.851Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\bhuva\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting --debug
+[debug] [2026-05-19T09:24:12.852Z] CLI Version:   15.18.0
+[debug] [2026-05-19T09:24:12.852Z] Platform:      win32
+[debug] [2026-05-19T09:24:12.852Z] Node Version:  v22.20.0
+[debug] [2026-05-19T09:24:12.853Z] Time:          Tue May 19 2026 14:54:12 GMT+0530 (India Standard Time)
+[debug] [2026-05-19T09:24:12.853Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-05-19T09:24:15.066Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-05-19T09:24:15.068Z] > authorizing via signed-in user (zylensolutionspvt@gmail.com)
+[debug] [2026-05-19T09:24:15.068Z] [iam] checking project topgeoai-new for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-05-19T09:24:15.069Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:24:15.069Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:24:15.070Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions [none]
+[debug] [2026-05-19T09:24:15.070Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions  x-goog-user-project=topgeoai-new
+[debug] [2026-05-19T09:24:15.070Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-05-19T09:24:34.357Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions, {"headers":{},"method":"POST","body":"{\"permissions\":[\"firebase.projects.get\",\"firebasehosting.sites.update\"]}"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions failed, reason: read ECONNRESET
+[debug] [2026-05-19T09:24:34.359Z] [iam] error while checking permissions, command may fail: Failed to make request to https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions
+[debug] [2026-05-19T09:24:34.361Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:24:34.361Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:24:34.362Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/topgeoai-new [none]
+[debug] [2026-05-19T09:24:34.837Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/topgeoai-new 200
+[debug] [2026-05-19T09:24:34.838Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/topgeoai-new {"projectId":"topgeoai-new","projectNumber":"411155064485","displayName":"topgeoai-new","name":"projects/topgeoai-new","resources":{"hostingSite":"topgeoai-new"},"state":"ACTIVE","etag":"1_19fa699d-1954-4113-b3db-0fa053758a5a"}
+[info] 
+[info] === Deploying to 'topgeoai-new'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-05-19T09:24:34.843Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:24:34.843Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:24:34.843Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/topgeoai-new/sites/topgeoai-new [none]
+[debug] [2026-05-19T09:24:53.897Z] *** [apiv2] error from fetch(https://firebasehosting.googleapis.com/v1beta1/projects/topgeoai-new/sites/topgeoai-new, {"headers":{},"method":"GET"}): FetchError: request to https://firebasehosting.googleapis.com/v1beta1/projects/topgeoai-new/sites/topgeoai-new failed, reason: read ECONNRESET
+[debug] [2026-05-19T09:24:54.384Z] FetchError: request to https://firebasehosting.googleapis.com/v1beta1/projects/topgeoai-new/sites/topgeoai-new failed, reason: read ECONNRESET
+    at ClientRequest.<anonymous> (C:\Users\bhuva\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\node-fetch\lib\index.js:1501:11)
+    at ClientRequest.emit (node:events:519:28)
+    at emitErrorEvent (node:_http_client:105:11)
+    at TLSSocket.socketErrorListener (node:_http_client:518:5)
+    at TLSSocket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[error] 
+[error] Error: Failed to make request to https://firebasehosting.googleapis.com/v1beta1/projects/topgeoai-new/sites/topgeoai-new
+[debug] [2026-05-19T09:27:15.286Z] ----------------------------------------------------------------------
+[debug] [2026-05-19T09:27:15.290Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\bhuva\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-05-19T09:27:15.290Z] CLI Version:   15.18.0
+[debug] [2026-05-19T09:27:15.291Z] Platform:      win32
+[debug] [2026-05-19T09:27:15.291Z] Node Version:  v22.20.0
+[debug] [2026-05-19T09:27:15.292Z] Time:          Tue May 19 2026 14:57:15 GMT+0530 (India Standard Time)
+[debug] [2026-05-19T09:27:15.292Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-05-19T09:27:17.074Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-05-19T09:27:17.074Z] > authorizing via signed-in user (zylensolutionspvt@gmail.com)
+[debug] [2026-05-19T09:27:17.075Z] [iam] checking project topgeoai-new for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-05-19T09:27:17.075Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:27:17.075Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:27:17.076Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions [none]
+[debug] [2026-05-19T09:27:17.076Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions  x-goog-user-project=topgeoai-new
+[debug] [2026-05-19T09:27:17.076Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-05-19T09:27:36.326Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions, {"headers":{},"method":"POST","body":"{\"permissions\":[\"firebase.projects.get\",\"firebasehosting.sites.update\"]}"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions failed, reason: read ECONNRESET
+[debug] [2026-05-19T09:27:36.327Z] [iam] error while checking permissions, command may fail: Failed to make request to https://cloudresourcemanager.googleapis.com/v1/projects/topgeoai-new:testIamPermissions
+[debug] [2026-05-19T09:27:36.328Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:27:36.329Z] Checked if tokens are valid: true, expires at: 1779185575615
+[debug] [2026-05-19T09:27:36.329Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/topgeoai-new [none]
+[debug] [2026-05-19T09:27:55.349Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects/topgeoai-new, {"headers":{},"method":"GET","signal":{"reason":""}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects/topgeoai-new failed, reason: read ECONNRESET
+[debug] [2026-05-19T09:27:55.349Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects/topgeoai-new (original: request to https://firebase.googleapis.com/v1beta1/projects/topgeoai-new failed, reason: read ECONNRESET)
+[error] 
+[error] Error: Assertion failed: resolving hosting target of a site with no site name or target name. This should have caused an error earlier
